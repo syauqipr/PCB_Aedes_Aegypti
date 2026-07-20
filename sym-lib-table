@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Freenove_ESP32-S3-WROOM")(type "KiCad")(uri "${KIPRJMOD}/lib_Aedes/Aedes_Symbol/Freenove_ESP32-S3-WROOM.kicad_sym")(options "")(descr ""))
+  (lib (name "yaaj_dcdc_stepdown_lm2596")(type "Legacy")(uri "${KIPRJMOD}/lib_Aedes/Aedes_Symbol/yaaj_dcdc_stepdown_lm2596.lib")(options "")(descr ""))
+  (lib (name "LDO-5-3V3-MODUL")(type "KiCad")(uri "${KIPRJMOD}/lib_Aedes/Aedes_Symbol/LDO-5-3V3-MODUL.kicad_sym")(options "")(descr ""))
+)

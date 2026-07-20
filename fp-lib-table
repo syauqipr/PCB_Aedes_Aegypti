@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RF_Module")(type "KiCad")(uri "${KIPRJMOD}/Aedes_Footprint/RF_Module.pretty")(options "")(descr ""))
+  (lib (name "Aedes_Footprint")(type "KiCad")(uri "${KIPRJMOD}/lib_Aedes/Aedes_Footprint")(options "")(descr ""))
+)
